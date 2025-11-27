@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Projects</title>
+    <!-- Importing Oswald (bold font) and Inter (standard font) for the new theme -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;700&family=Inter:wght@300;400;700&display=swap">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Define the new dark, geometric theme palette */
+        :root {
+            --primary-color: #00ADB5; /* Light Teal (for accents) */
+            --secondary-color: #92b4a5; /* Light Green-Gray */
+            --text-light: #7b9194; /* Near White */
+            --text-dark: #333333; /* Dark Gray */
+            --background-dark: #1A2333; /* Deep Navy Blue (Main Background) */
+            --background-light: #2C394B; /* Darker Blue-Gray (Card/Section Background) */
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--background-dark);
+            color: var(--text-light); /* Light text on dark background */
+            line-height: 1.6;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* ---------------------------------- */
+        /* Header and Navigation Styles (Must match aboutus.html) */
+        /* ---------------------------------- */
+
+        header {
+            background-color: var(--background-light);
+            padding: 1rem 0;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+
+        .logo {
+            font-family: 'Oswald', sans-serif;
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--primary-color);
+            text-decoration: none;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 2rem;
+        }
+
+        .nav-links a {
+            color: var(--text-light);
+            text-decoration: none;
+            font-weight: 400;
+            transition: color 0.3s ease, border-bottom 0.3s ease;
+            padding-bottom: 0.2rem;
+        }
+
+        .nav-links a:hover, .nav-links a.active {
+            color: var(--primary-color);
+            border-bottom: 2px solid var(--primary-color);
+        }
+
+        /* ---------------------------------- */
+        /* Main Content & Section Styles */
+        /* ---------------------------------- */
+
+        main {
+            flex-grow: 1;
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1.5rem;
+            width: 100%;
+        }
+
+        .projects-section h1 {
+            font-family: 'Oswald', sans-serif;
+            font-size: 3rem;
+            font-weight: 700;
+            color: var(--text-light);
+            text-align: center;
+            margin-bottom: 2rem;
+            border-bottom: 3px solid var(--primary-color);
+            padding-bottom: 0.5rem;
+        }
+
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .project-card {
+            background-color: var(--background-light);
+            padding: 1.5rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+        }
+
+        .project-card h2 {
+            font-family: 'Oswald', sans-serif;
+            color: var(--primary-color);
+            font-size: 1.8rem;
+            margin-bottom: 0.75rem;
+            border-bottom: 1px dashed rgba(255, 255, 255, 0.1);
+            padding-bottom: 0.5rem;
+        }
+
+        .project-card p {
+            font-size: 1rem;
+            margin-bottom: 1rem;
+            color: var(--secondary-color);
+        }
+
+        .project-card .tags {
+            margin-bottom: 1rem;
+        }
+
+        .project-card .tag {
+            display: inline-block;
+            background-color: var(--primary-color);
+            color: var(--background-dark);
+            padding: 0.3rem 0.6rem;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            margin-right: 0.5rem;
+        }
+
+        .project-card .links a {
+            color: var(--secondary-color);
+            text-decoration: none;
+            margin-right: 1.5rem;
+            transition: color 0.3s ease;
+        }
+
+        .project-card .links a:hover {
+            color: var(--primary-color);
+        }
+
+        .project-card .links i {
+            margin-right: 0.3rem;
+        }
+
+        /* ---------------------------------- */
+        /* Footer Styles (Must match aboutus.html) */
+        /* ---------------------------------- */
+        footer {
+            background-color: var(--background-light);
+            color: var(--secondary-color);
+            text-align: center;
+            padding: 1.5rem 0;
+            margin-top: auto;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        footer p {
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header/Navigation (Semantic HTML) -->
+    <header>
+        <nav>
+            <a href="aboutme.html" class="logo">Ishna Naveen Portfolio</a>
+            <ul class="nav-links">
+                <li><a href="aboutme.html">About Me</a></li>
+                <li><a href="project.html" class="active">Projects</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content Area -->
+    <main>
+        <!-- Projects Section -->
+        <section class="projects-section">
+            <h1>Featured Projects & Skills</h1>
+
+            <div class="project-grid">
+                
+                <!-- Project 1: C++ Data Structures -->
+                <article class="project-card">
+                    <h2>C++ Data Structures</h2>
+                    <p>Implementation of fundamental data structures like linked lists, stacks, and queues using C++ for efficient memory management and algorithm practice.</p>
+                    <div class="tags">
+                        <span class="tag">C++</span>
+                        <span class="tag">Data Structures</span>
+                        <span class="tag">Algorithms</span>
+                    </div>
+                    <div class="links">
+                        <a href="https://github.com/ishnanaveen" target="_blank"><i class="fab fa-github"></i> Code Repo</a>
+                    </div>
+                </article>
+
+                <!-- Project 2: HTML & CSS Web Design -->
+                <article class="project-card">
+                    <h2>Responsive Web Design</h2>
+                    <p>A showcase of clean, semantic HTML and modern CSS techniques, focusing on mobile-first design and accessibility best practices.</p>
+                    <div class="tags">
+                        <span class="tag">HTML5</span>
+                        <span class="tag">CSS3</span>
+                        <span class="tag">Responsive Design</span>
+                    </div>
+                    <div class="links">
+                        <a href="aboutme.html" target="_blank"><i class="fas fa-eye"></i> Live Demo (This Site!)</a>
+                    </div>
+                </article>
+
+                <!-- Project 3: Database Management / SQL -->
+                <article class="project-card">
+                    <h2>Database Management System</h2>
+                    <p>A project involving the design and implementation of a relational database schema, using SQL for querying, transactions, and integrity control.</p>
+                    <div class="tags">
+                        <span class="tag">SQL</span>
+                        <span class="tag">MySQL</span>
+                        <span class="tag">Database Design</span>
+                    </div>
+                    <div class="links">
+                        <a href="https://github.com/ishnanaveen" target="_blank"><i class="fab fa-github"></i> Code Repo</a>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer for copyright and general information (Semantic HTML) -->
+    <footer>
+        <p>&copy; 2025 Ishna Naveen. Kinnaird College CS Portfolio Project.</p>
+    </footer>
+</body>
+</html>

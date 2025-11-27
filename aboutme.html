@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - About Me</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;700&family=Inter:wght@300;400;700&display=swap">
+    <script src="https://kit.fontawesome.com/your-font-awesome-kit-code.js" crossorigin="anonymous"></script> 
+    <style>
+        /* (CSS SAME — UNCHANGED) */
+        :root {
+            --primary-color: #00ADB5;
+            --secondary-color: #92b4a5;
+            --text-light: #F7F7F7;
+            --text-dark: #333333;
+            --background-dark: #1A2333;
+            --background-light: #2C394B;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--background-dark);
+            color: var(--text-light);
+            line-height: 1.6;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+        header {
+            background-color: var(--background-light);
+            padding: 1rem 0;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+        .logo {
+            font-family: 'Oswald', sans-serif;
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--primary-color);
+            text-decoration: none;
+        }
+        .nav-links { list-style: none; display: flex; gap: 2rem; }
+        .nav-links a {
+            color: var(--text-light);
+            text-decoration: none;
+            padding-bottom: 0.2rem;
+            transition: 0.3s;
+        }
+        .nav-links a:hover, .nav-links a.active {
+            color: var(--primary-color);
+            border-bottom: 2px solid var(--primary-color);
+        }
+        main {
+            flex-grow: 1;
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1.5rem;
+            width: 100%;
+        }
+        .about-section {
+            background-color: var(--background-light);
+            padding: 3rem;
+            border-radius: 12px;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 3rem;
+            align-items: center;
+        }
+        .profile-card figure { display: flex; flex-direction: column; align-items: center; }
+        .profile-card img {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid var(--primary-color);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+            margin-bottom: 1.5rem;
+        }
+        .profile-card figcaption {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: var(--primary-color);
+            text-align: center;
+        }
+        .description h1 {
+            font-family: 'Oswald', sans-serif;
+            font-size: 3.5rem;
+            font-weight: 700;
+            color: var(--text-light);
+            margin-bottom: 0.5rem;
+            text-transform: uppercase;
+        }
+        .description h2 {
+            font-size: 1.5rem;
+            font-weight: 300;
+            color: var(--secondary-color);
+            margin-bottom: 2rem;
+        }
+        .description p { margin-bottom: 1rem; font-size: 1.1rem; }
+        #contact {
+            padding: 3rem 0;
+            text-align: center;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            margin-top: 2rem;
+        }
+        #contact h2 {
+            font-family: 'Oswald', sans-serif;
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 2rem;
+        }
+        .contact-grid { display: flex; justify-content: center; gap: 4rem; flex-wrap: wrap; }
+        .contact-item { display: flex; flex-direction: column; align-items: center; }
+        .contact-item i {
+            font-size: 2rem;
+            color: var(--primary-color);
+            margin-bottom: 0.5rem;
+        }
+        .contact-item a, .contact-item p { color: var(--secondary-color); text-decoration: none; transition: 0.3s; }
+        footer {
+            background-color: var(--background-light);
+            color: var(--secondary-color);
+            text-align: center;
+            padding: 1.5rem 0;
+            margin-top: auto;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <a href="aboutme.html" class="logo">Ishna Naveen Portfolio</a>
+            <ul class="nav-links">
+                <li><a href="aboutme.html" class="active">About Me</a></li>
+                <li><a href="project.html">Projects</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="about-section">
+            <figure class="profile-card">
+                <img src="https://placehold.co/200x200/00ADB5/1A2333?text=Ishna" alt="Profile Picture" loading="lazy">
+                <figcaption>Computer Science Student</figcaption>
+            </figure>
+
+            <div class="description">
+                <h1>Hello, I'm Ishna Naveen</h1>
+                <h2>A Web Developer and Computer Science Student</h2>
+                <p>Welcome to my digital portfolio! I am currently pursuing my Bachelor's degree in Computer Science.</p>
+                <p>My passion lies in transforming ideas into digital experiences through clean code, responsive layouts, and optimized solutions.</p>
+                <p>This project showcases my fundamental skills in HTML, CSS, and web design principles.</p>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Get In Touch</h2>
+            <address class="contact-grid">
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <p>Lahore, Punjab, Pakistan</p>
+                </div>
+
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <p>+92 300-0000000</p>
+                </div>
+
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <a href="mailto:dummy.email@example.com">dummy.email@example.com</a>
+                </div>
+
+                <div class="contact-item">
+                    <i class="fab fa-github"></i>
+                    <a href="#" target="_blank">github-username</a>
+                </div>
+            </address>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Ishna Naveen. Portfolio Project.</p>
+    </footer>
+
+</body>
+</html>
